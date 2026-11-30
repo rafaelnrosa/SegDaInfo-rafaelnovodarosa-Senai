@@ -1,5 +1,7 @@
 # Projeto de Segurança da Informação — Cleithulhu Tech
 
+Github: 
+Vídeo: https://drive.google.com/file/d/1ts8EvZHuee7saZxv6B9uha6ZFabL5iGI/view?usp=sharing 
 Este trabalho apresenta uma análise de segurança da informação para a Cleithulhu Tech, uma startup fictícia de entregas rápidas de pescados exóticos e suprimentos náuticos. O cenário considera dados pessoais de clientes, informações relacionadas a pagamentos e fragilidades como credenciais compartilhadas, arquivos de configuração versionados e contas sem autenticação multifator.
 
 ## Objetivo
